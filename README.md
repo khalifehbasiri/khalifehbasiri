@@ -41,7 +41,7 @@ This is where I try ideas, follow rabbit holes, and turn what I learn into usefu
 
 `an AI experiment` &nbsp; `something I'm debugging` &nbsp; `something I'm building`
 
-Right now, the workbench has [ZDash](https://www.zdash.app/) on it. The other experiments live in the repos below.
+Right now, the workbench has [ZDash](https://kbasiri.com/projects/zdash) on it. The other experiments live in the repos below.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/offline-dark.svg">
